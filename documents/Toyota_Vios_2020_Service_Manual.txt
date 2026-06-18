@@ -1,0 +1,22 @@
+TÀI LIỆU SỬA CHỮA (SERVICE MANUAL) - TOYOTA VIOS 2020 (BẢN RÚT GỌN)
+
+1. MÃ LỖI OBD2 PHỔ BIẾN
+- Mã lỗi P0171: Hệ thống quá nghèo nhiên liệu (Bank 1).
+  + Nguyên nhân có thể: Cảm biến lưu lượng khí nạp (MAF) bị bẩn hoặc hỏng, rò rỉ đường ống chân không nạp, áp suất nhiên liệu thấp, hoặc kim phun bị tắc.
+  + Cách xử lý: Vệ sinh cảm biến MAF trước tiên. Xóa lỗi và chạy thử nghiệm. Nếu lỗi lặp lại, dùng đồng hồ đo áp suất bơm xăng (Chuẩn: 3.1 - 3.5 bar).
+
+- Mã lỗi P0420: Hiệu suất hệ thống xúc tác dưới mức tiêu chuẩn (Bank 1).
+  + Nguyên nhân: Bầu catalytic converter bị tắc hoặc mòn, cảm biến oxy số 2 (sau bầu lọc) báo sai lệch.
+  + Cách xử lý: Kiểm tra đồ thị cảm biến oxy số 2 trên máy chẩn đoán. Nếu đồ thị dao động liên tục theo hình sin giống cảm biến số 1, bầu lọc khí thải đã hỏng, cần thay thế.
+
+2. HỆ THỐNG ĐIỆN VÀ CẢM BIẾN
+- Sơ đồ dây điện Cảm biến Oxy (O2 Sensor) phía trước:
+  + Dây số 1 (Màu Trắng sọc Đỏ): Nguồn cấp sấy (Heater 12V).
+  + Dây số 2 (Màu Đen): Mát sấy (Ground).
+  + Dây số 3 (Màu Xanh lá): Tín hiệu cảm biến (Signal 0.1V - 0.9V).
+  + Dây số 4 (Màu Nâu): Mát tín hiệu cảm biến.
+  
+3. BẢO DƯỠNG ĐỊNH KỲ
+- Dung tích nhớt động cơ: 3.3 Lít (nếu không thay lọc), 3.5 Lít (nếu thay cả lọc nhớt). Khuyến cáo dùng loại 5W-30 SN.
+- Lực siết ốc xả nhớt: 37 Nm.
+- Lực siết ốc bánh xe: 103 Nm.

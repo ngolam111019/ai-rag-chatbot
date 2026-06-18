@@ -1,0 +1,19 @@
+SỔ TAY KỸ THUẬT - FORD RANGER 2019 MÁY DẦU 2.2L (RÚT GỌN)
+
+1. THÔNG SỐ LỰC SIẾT ĐỘNG CƠ (TORQUE SPECS)
+- Nắp quy lát (Cylinder Head Bolts): 
+  Chú ý: Phải thay ốc mới khi tháo nắp quy lát. Thứ tự siết theo hình xoắn ốc từ trong ra ngoài.
+  + Bước 1: Siết tất cả các ốc với lực 40 Nm.
+  + Bước 2: Siết thêm 90 độ.
+  + Bước 3: Siết thêm 90 độ nữa.
+- Lực siết ốc tay dên (Connecting Rod Bolts): 30 Nm + 90 độ.
+- Lực siết ốc carte (Oil Pan): 10 Nm.
+
+2. MÃ LỖI ĐỘC QUYỀN TRÊN RANGER
+- Mã lỗi P228C: Áp suất bơm nhiên liệu cao áp vượt quá giới hạn kiểm soát.
+  + Xử lý: Kiểm tra van điều áp trên bơm cao áp (SCV valve). Thường van này bị kẹt do nhiên liệu bẩn. Thay van SCV và reset lại thông số bơm bằng máy tính.
+- Mã lỗi U0100: Mất giao tiếp với hộp PCM.
+  + Xử lý: Kiểm tra giắc nối điện tổng phía dưới hộp cầu chì khoang máy. Dòng Ranger hay bị lỏng giắc hoặc chuột cắn dây điện Canbus tại vị trí này.
+
+3. HỆ THỐNG NƯỚC LÀM MÁT
+- Dung tích nước làm mát toàn hệ thống: 9.5 Lít. Sử dụng nước làm mát màu cam (Orange) chuẩn Ford WSS-M97B44-D. Không pha trộn với các màu nước khác.
